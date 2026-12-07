@@ -1,0 +1,1 @@
+{"description":"Entry for the make.fun bounty 'The GPS Has No Idea Where You Are': one GPS one-liner.","main":"main.ts","name":"gps-no-idea-20261207","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
